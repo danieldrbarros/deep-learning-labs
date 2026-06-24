@@ -1,5 +1,50 @@
-# Object file
-*.o
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
 
-# Ada Library Information
-*.ali
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (optional)
+datasets/raw/
+datasets/tmp/
+
+# Models (optional)
+models/checkpoints/
+models/*.pt
+models/*.pth
+models/*.ckpt
+models/*.h5
+
+# Environment Variables
+.env
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Cache
+.cache/
